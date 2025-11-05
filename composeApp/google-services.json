@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1019472787055",
+    "project_id": "time-money-a6179",
+    "storage_bucket": "time-money-a6179.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019472787055:android:b7c05a0b8ce866a27f7f9a",
+        "android_client_info": {
+          "package_name": "org.next.level.software.timemoney"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwxcSCzzBZXBeL2NqAcpSPM3I-C3VJQ5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
